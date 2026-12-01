@@ -1,5 +1,5 @@
 {
-    "version": "1.8.0",
+    "version": "1.9.0",
     "updated_at": "Wed Nov 25 2026 09:05:46 GMT+0000 (Coordinated Universal Time)",
     "result": {
         "title": "Nintendo Music",
@@ -59,7 +59,7 @@
         "adSupported": true,
         "released": "7 Oct 2024",
         "updated": 1795597546000,
-        "version": "1.8.0",
+        "version": "1.9.0",
         "recentChanges": "<br>We&#39;ve fixed some issues to allow for a smoother experience when using this app.",
         "comments": null,
         "preregister": false,

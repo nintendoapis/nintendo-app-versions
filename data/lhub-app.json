@@ -1,18 +1,18 @@
 {
-    "version": "6.8.0",
-    "revision": "c869f3ff",
+    "version": "6.9.0",
+    "revision": "b8d470ee",
     "app_env": {
         "CODE": "lp1",
         "API_ENDPOINT": "https://lp1.nso.nintendo.net/api",
         "ACCOUNT_WEB_PAGE_HOST": "https://accounts.nintendo.com",
-        "VERSION": "6.8.0",
-        "GIT_COMMIT_HASH": "c869f3ff",
+        "VERSION": "6.9.0",
+        "GIT_COMMIT_HASH": "b8d470ee",
         "NX": true,
         "OUNCE": false,
         "NINTENDO_BROWSER": true,
         "PC_VIEWER": false
     },
-    "build_id": "s5GEydcSLYBKtHGukRb6w",
+    "build_id": "brYDmYcjB0UePmId5xS8j",
     "build_manifest": {
         "__rewrites": {
             "afterFiles": [],
@@ -23,59 +23,59 @@
             "static/chunks/74bffcdc-9aa879e1ccc749bc.js",
             "static/chunks/506-1f4a43e81e039982.js",
             "static/chunks/234-39d7ea9803765a1a.js",
-            "static/chunks/427-a582a20758dafe59.js",
+            "static/chunks/427-c413afeaf0bcc150.js",
             "static/css/3f2abbdf4ab3cb18.css",
-            "static/chunks/pages/index-f4994c53c0d251c0.js"
+            "static/chunks/pages/index-330b6bde62b59cc2.js"
         ],
         "/_error": [
-            "static/chunks/pages/_error-d137b0d890a70a8a.js"
+            "static/chunks/pages/_error-a14c755097bf589d.js"
         ],
         "/dk-challenge/cards": [
-            "static/chunks/764-776b7c7332877429.js",
-            "static/chunks/pages/dk-challenge/cards-4ac1416fefa2077f.js"
+            "static/chunks/764-f80251abb5489d0b.js",
+            "static/chunks/pages/dk-challenge/cards-5f690a95b3af0302.js"
         ],
         "/dk-challenge/cards/[id]": [
-            "static/chunks/764-776b7c7332877429.js",
-            "static/chunks/pages/dk-challenge/cards/[id]-d458adbfb2940f79.js"
+            "static/chunks/764-f80251abb5489d0b.js",
+            "static/chunks/pages/dk-challenge/cards/[id]-85da19ff39f6ef37.js"
         ],
         "/gift/revival/[categoryKey]": [
             "static/chunks/74bffcdc-9aa879e1ccc749bc.js",
             "static/chunks/234-39d7ea9803765a1a.js",
-            "static/chunks/427-a582a20758dafe59.js",
-            "static/chunks/pages/gift/revival/[categoryKey]-e011a252d7a3283d.js"
+            "static/chunks/427-c413afeaf0bcc150.js",
+            "static/chunks/pages/gift/revival/[categoryKey]-3e1f976d791f7467.js"
         ],
         "/guide/[name]": [
             "static/chunks/513-ba62272721a8455a.js",
-            "static/chunks/pages/guide/[name]-2b908fa75a24a525.js"
+            "static/chunks/pages/guide/[name]-4c273048781e7a76.js"
         ],
         "/icon-collection": [
             "static/chunks/74bffcdc-9aa879e1ccc749bc.js",
             "static/chunks/234-39d7ea9803765a1a.js",
-            "static/chunks/pages/icon-collection-24f117ad1cac8171.js"
+            "static/chunks/pages/icon-collection-e92baa2a8371912a.js"
         ],
         "/icon-collection/parts": [
-            "static/chunks/pages/icon-collection/parts-b5d627f9875b4918.js"
+            "static/chunks/pages/icon-collection/parts-5d94c589e76d9ea9.js"
         ],
         "/icon-share/[id]": [
-            "static/chunks/pages/icon-share/[id]-271c97d5f5566535.js"
+            "static/chunks/pages/icon-share/[id]-2b1251d3c52fe4ec.js"
         ],
         "/license": [
             "static/chunks/pages/license-e0ba4b15401c14cc.js"
         ],
         "/mission": [
-            "static/chunks/pages/mission-41e5b02c7238e3fc.js"
+            "static/chunks/pages/mission-89a38d360ab8f3d3.js"
         ],
         "/mission-history": [
             "static/chunks/74bffcdc-9aa879e1ccc749bc.js",
             "static/chunks/234-39d7ea9803765a1a.js",
-            "static/chunks/pages/mission-history-d0411402bf64afa4.js"
+            "static/chunks/pages/mission-history-b8074a882a07976c.js"
         ],
         "/point-detail": [
-            "static/chunks/pages/point-detail-10f7c59d11afb7e2.js"
+            "static/chunks/pages/point-detail-b465645591c8849e.js"
         ],
         "/[category]/detail/[id]": [
             "static/chunks/513-ba62272721a8455a.js",
-            "static/chunks/pages/[category]/detail/[id]-1a31d69d144d0198.js"
+            "static/chunks/pages/[category]/detail/[id]-501c1d81b181fb66.js"
         ],
         "sortedPages": [
             "/",
@@ -96,5 +96,5 @@
         ]
     },
     "html_url": "https://lp1.nso.nintendo.net/?country=GB&menu_page=home",
-    "html_sha256": "8637e76d0e1cc704c7d1627934772f5b736d94ced398a79c94783105d0a5df85"
+    "html_sha256": "90bd0942fb61d9137485fb9b4295bec0d3254d587450543e54830e54f996ca6f"
 }

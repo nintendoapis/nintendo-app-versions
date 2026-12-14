@@ -9,20 +9,20 @@
         "artistId": 1062496488,
         "artistName": "Nintendo Co., Ltd.",
         "artistViewUrl": "https://apps.apple.com/gb/developer/nintendo-co-ltd/id1062496488?uo=4",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/1a/26/dc1a26ff-3ade-40a8-a161-5c14f6239af1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
-        "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/1a/26/dc1a26ff-3ade-40a8-a161-5c14f6239af1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
-        "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dc/1a/26/dc1a26ff-3ade-40a8-a161-5c14f6239af1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/c8/0e/a3c80e9e-c695-86d9-9f98-44de162a4d1b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/100x100bb.jpg",
+        "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/c8/0e/a3c80e9e-c695-86d9-9f98-44de162a4d1b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+        "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/c8/0e/a3c80e9e-c695-86d9-9f98-44de162a4d1b/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/60x60bb.jpg",
         "averageUserRating": null,
         "averageUserRatingForCurrentVersion": null,
         "bundleId": "com.nintendo.znca",
         "contentAdvisoryRating": "12+",
         "currency": "GBP",
-        "currentVersionReleaseDate": "2026-11-20T01:31:37Z",
+        "currentVersionReleaseDate": "2026-12-14T02:32:18Z",
         "description": "The Nintendo Switch App is designed to help enhance your online gameplay experience on Nintendo Switch™ 2 and Nintendo Switch. With this app, you can use friend features and game-specific services even when you're not playing! You can also view and share screenshots and videos uploaded from your console.\n\n◆ Check friends' online status\n\nYou can check whether your friends are online and see what games they're playing. You can also choose to receive a notification in the app when a friend comes online.\n\n◆ Use your smart device to add friends\n\nYou can add friends via their friend code or a QR Code even when you're not using your console.\n\n◆ View your screenshots and videos\n\nYou can upload screenshots and videos saved in your console's album to the app, then view, save and share them.\n\n◆ Game-specific services\n\nYou can access various features designed to enhance your online experience for supported games.\n\nCurrently, game-specific services are available for these games:\n\n　・ The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition, The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition and The Legend of Zelda: Ocarina of Time\n　　　・ Share schematics, items or ocarina performances via QR Codes\n　　　・ And more!\n\n　・ Splatoon 3\n　　　・ View the online status of friends playing the game\n　　　・ View your battle and Salmon Run stats\n　　　・ View upcoming stage schedules\n　　　・ And more!\n\n　・ Animal Crossing: New Horizons\n　　　・ Send custom designs created in Animal Crossing games on Nintendo 3DS to Animal Crossing: New Horizons\n　　　・ Use your smart device to send messages that appear in-game\n　　　・ View the online status of your Best Friends\n　　　・ And more!\n\n　・ Super Smash Bros. Ultimate\n　　　・ View posted images and videos\n　　　・ Queue downloads of user-created stages to play them in your copy of the game\n　　　・ Receive notifications about upcoming events\n　　　・ And more!\n\n　・ Splatoon 2\n　　　・ Check leaderboards and map schedules\n　　　・ View your battle and Salmon Run stats\n　　　・ And more!\n\nAttention:\n● A Nintendo Switch 2/Nintendo Switch console and supported software are required to use the service.\n● A paid membership to Nintendo Switch Online is required to use some of the features of this app.\n● You must have a Nintendo Account for ages 13 and up in order to use some of this app's features.\n● Permanent internet connection required for use.\n● May contain advertisements and product placement.\n● Please see support.nintendo.com for details about the GameChat feature.\n\nQR Code is a registered trademark of DENSO WAVE INCORPORATED in JAPAN and other countries.",
         "features": [
             "iosUniversal"
         ],
-        "fileSizeBytes": "49489920",
+        "fileSizeBytes": "49567744",
         "formattedPrice": "Free",
         "genreIds": [
             "6016"
@@ -60,7 +60,7 @@
         "primaryGenreId": 6016,
         "primaryGenreName": "Entertainment",
         "releaseDate": "2017-07-19T00:57:14Z",
-        "releaseNotes": "Various issues are now resolved.",
+        "releaseNotes": "Small improvements have been made.",
         "screenshotUrls": [
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d1/0a/97/d10a9748-955a-d06b-ac6f-4780864f5a12/000_iphone67_en-GB_@e4fd98ab0ec16058be67aa0e4210cdaa15dabe1b@.png/320x480bb.jpg",
             "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/e8/ac/1ce8ac45-3be4-07d2-f91a-e182b294f4e6/001_iphone67_en-GB_@2e3b2908f8079f127f9c5804e951ffb2bbe6de48@.png/320x480bb.jpg",
@@ -212,8 +212,8 @@
         "trackViewUrl": "https://apps.apple.com/gb/app/nintendo-switch-app/id1234806557?uo=4",
         "userRatingCount": null,
         "userRatingCountForCurrentVersion": null,
-        "version": "3.6.1",
+        "version": "3.7.0",
         "wrapperType": "software"
     },
-    "version": "3.6.1"
+    "version": "3.7.0"
 }

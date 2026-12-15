@@ -1,6 +1,11 @@
 {
     "versions": [
         {
+            "version": "3.7.0",
+            "label": "Ver. 3.7.0 [Released 14/12/26]  ",
+            "release_notes_html": "<div class=\"collapse\" id=\"v370\" rel=\"1\"> <h2>Ver. 3.7.0</h2> <ul><li>Small improvements have been made.</li></ul> </div>"
+        },
+        {
             "version": "3.6.0",
             "label": "Ver. 3.6.0 [Released 29/10/26]  ",
             "release_notes_html": "<div class=\"collapse\" id=\"v360\" rel=\"1\"> <h2>Ver. 3.6.0</h2> <ul><li>Small improvements have been made.</li></ul> </div>"

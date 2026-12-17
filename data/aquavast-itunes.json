@@ -1,29 +1,29 @@
 {
     "result": {
         "advisories": [
-            "Infrequent/Mild Sexual Content and Nudity",
             "Infrequent/Mild Cartoon or Fantasy Violence",
-            "Infrequent/Mild Horror/Fear Themes",
-            "Infrequent/Mild Profanity or Crude Humour"
+            "Infrequent/Mild Sexual Content and Nudity",
+            "Infrequent/Mild Profanity or Crude Humour",
+            "Infrequent/Mild Horror/Fear Themes"
         ],
         "appletvScreenshotUrls": [
         ],
         "artistId": 1062496488,
         "artistName": "Nintendo Co., Ltd.",
         "artistViewUrl": "https://apps.apple.com/gb/developer/nintendo-co-ltd/id1062496488?uo=4",
-        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/dc/9e/0fdc9e0a-03a8-5f91-e981-36da78467094/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
-        "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/dc/9e/0fdc9e0a-03a8-5f91-e981-36da78467094/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
-        "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/0f/dc/9e/0fdc9e0a-03a8-5f91-e981-36da78467094/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/2e/5a/e82e5ac8-04aa-4a66-cb4c-78803ee4580f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/100x100bb.jpg",
+        "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/2e/5a/e82e5ac8-04aa-4a66-cb4c-78803ee4580f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+        "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e8/2e/5a/e82e5ac8-04aa-4a66-cb4c-78803ee4580f/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/60x60bb.jpg",
         "averageUserRating": null,
         "averageUserRatingForCurrentVersion": null,
         "bundleId": "com.nintendo.znsa",
         "contentAdvisoryRating": "12+",
         "currency": "GBP",
-        "currentVersionReleaseDate": "2026-11-24T01:03:32Z",
-        "description": "Nintendo Today! is an app that brings you daily updates from Nintendo based on what you like.\n\n◆ Animated Calendar\nKeep track of the date with an animated calendar featuring your choice of characters.\n\n◆ Daily Updates\nGet updates on all things Nintendo – including Nintendo Switch 2 news, game info, videos, comics, and more – every day.\n\n◆ Event Schedule\nKeep up with Nintendo-related events, including game releases. Link with the Google Calendar app to display your own events as well.\n\n◆ Customise Your Home Screen\nAdd a calendar widget featuring art from your favourite Nintendo game series.\n\n[Terms of Use]\nNintendo Account and persistent internet connection required. Data charges may apply.\nRequires iOS 16.0 or later.\n\n© Nintendo",
+        "currentVersionReleaseDate": "2026-12-17T01:03:26Z",
+        "description": "Nintendo Today! is an app that brings you daily updates from Nintendo based on what you like.\n\n◆ Animated Calendar\nKeep track of the date with an animated calendar featuring your choice of characters.\n\n◆ Daily Updates\nGet updates on all things Nintendo – including Nintendo Direct news, game info, videos, comics, and more – every day.\n\n◆ Event Schedule\nKeep up with Nintendo-related events, including game releases. Link with the Google Calendar app to display your own events as well.\n\n◆ Customise Your Home Screen\nAdd a calendar widget featuring art from your favourite Nintendo game series.\n\n[Terms of Use]\nNintendo Account and persistent internet connection required. Data charges may apply.\nRequires iOS 16.0 or later.\n\n© Nintendo",
         "features": [
         ],
-        "fileSizeBytes": "219645952",
+        "fileSizeBytes": "266987520",
         "formattedPrice": "Free",
         "genreIds": [
             "6012",
@@ -55,16 +55,15 @@
         "primaryGenreId": 6012,
         "primaryGenreName": "Lifestyle",
         "releaseDate": "2025-03-27T07:00:00Z",
-        "releaseNotes": "We've fixed a few issues to make it easier for you to use.",
+        "releaseNotes": "We've improved the app to make it more convenient to use.\n\nThe update includes:\n・A feature that allows you to follow content you’re interested in and delivers that content to your Home screen\n・A page where you can view content in a list arranged by series.\n\nYou can now go back and view previously released content all in one place.",
         "screenshotUrls": [
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/98/d8/ba/98d8ba0b-8ae4-e8be-b6f5-8cd512b7c94e/en-GB_1.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/99/e3/49/99e34944-8a09-7c82-d3d7-2c443dbcc575/en-GB_2.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/25/c4/96/25c4964f-c443-035c-54c0-7f339c52feea/en-GB_3.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f6/c2/20/f6c2206d-7ace-c1a7-f2a7-d6130f8197cd/en-GB_4.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/9d/b4/149db433-635a-09f0-05db-d87f4ca76453/en-GB_5.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f5/9b/21/f59b2152-810c-6105-24db-77d68e438fab/en-GB_6.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/c6/15/8f/c6158f94-0e36-5b40-2ef8-30c12baa4ef2/en-GB_7.png/320x480bb.jpg",
-            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9a/8f/a8/9a8fa865-8af9-df87-cea3-758d4cc80db2/en-GB_8.png/320x480bb.jpg"
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/a8/85/b4/a885b4f8-0e00-ea05-3068-93c0b572f0a6/NT_appstore_01_en-GB_261210.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/10/1f/e2101fe3-3d74-4910-834e-fbf04da13dfd/NT_appstore_02_en-GB_261210.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/01/80/68/018068f7-c13c-9ddf-cf96-e22d9f804f35/NT_appstore_03_en-GB_261210.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/10/b4/91/10b49159-4dfa-8ba9-4cb1-d33d03d66c21/NT_appstore_04_en-GB_261210.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d3/eb/06/d3eb0678-6ccb-27f0-405e-04d67b797434/NT_appstore_05_en-GB_261210.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/51/0f/ac/510fac9f-90ce-9e63-7827-7ae7be81aed7/NT_appstore_06_en-GB_261210-02.png/320x480bb.jpg",
+            "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/50/eb/f7/50ebf7a4-e96c-afea-6e17-63fda7b65f7c/en-GB_8.png/320x480bb.jpg"
         ],
         "sellerName": "Nintendo Co., Ltd.",
         "sellerUrl": "https://www.nintendo.com/regionselector/",
@@ -209,8 +208,8 @@
         "trackViewUrl": "https://apps.apple.com/gb/app/nintendo-today/id6736725704?uo=4",
         "userRatingCount": null,
         "userRatingCountForCurrentVersion": null,
-        "version": "4.2.2",
+        "version": "5.0",
         "wrapperType": "software"
     },
-    "version": "4.2.2"
+    "version": "5.0"
 }

@@ -1,18 +1,18 @@
 {
-    "version": "6.9.1",
-    "revision": "96b64647",
+    "version": "6.10.0",
+    "revision": "2d4ceb07",
     "app_env": {
         "CODE": "lp1",
         "API_ENDPOINT": "https://lp1.nso.nintendo.net/api",
         "ACCOUNT_WEB_PAGE_HOST": "https://accounts.nintendo.com",
-        "VERSION": "6.9.1",
-        "GIT_COMMIT_HASH": "96b64647",
+        "VERSION": "6.10.0",
+        "GIT_COMMIT_HASH": "2d4ceb07",
         "NX": true,
         "OUNCE": false,
         "NINTENDO_BROWSER": true,
         "PC_VIEWER": false
     },
-    "build_id": "rmWeElRSNXetCQlulWIlo",
+    "build_id": "hn2GG0O0O4nXZQMbpCt6o",
     "build_manifest": {
         "__rewrites": {
             "afterFiles": [],
@@ -23,9 +23,9 @@
             "static/chunks/74bffcdc-9aa879e1ccc749bc.js",
             "static/chunks/506-1f4a43e81e039982.js",
             "static/chunks/234-39d7ea9803765a1a.js",
-            "static/chunks/427-703b429e40780510.js",
+            "static/chunks/427-bfd8a30e5733d781.js",
             "static/css/3f2abbdf4ab3cb18.css",
-            "static/chunks/pages/index-57062f7c23b528f7.js"
+            "static/chunks/pages/index-c5d2a4a22a9d2d83.js"
         ],
         "/_error": [
             "static/chunks/pages/_error-5ba9bb84c06954bc.js"
@@ -41,17 +41,17 @@
         "/gift/revival/[categoryKey]": [
             "static/chunks/74bffcdc-9aa879e1ccc749bc.js",
             "static/chunks/234-39d7ea9803765a1a.js",
-            "static/chunks/427-703b429e40780510.js",
+            "static/chunks/427-bfd8a30e5733d781.js",
             "static/chunks/pages/gift/revival/[categoryKey]-e331e0fa7927a6d6.js"
         ],
         "/guide/[name]": [
             "static/chunks/513-ba62272721a8455a.js",
-            "static/chunks/pages/guide/[name]-845443d1566fe4c2.js"
+            "static/chunks/pages/guide/[name]-26df3116a0320de5.js"
         ],
         "/icon-collection": [
             "static/chunks/74bffcdc-9aa879e1ccc749bc.js",
             "static/chunks/234-39d7ea9803765a1a.js",
-            "static/chunks/pages/icon-collection-5270e79219f6222b.js"
+            "static/chunks/pages/icon-collection-9c2bd373ff4d6f9d.js"
         ],
         "/icon-collection/parts": [
             "static/chunks/pages/icon-collection/parts-f27c90a26329035f.js"
@@ -75,7 +75,7 @@
         ],
         "/[category]/detail/[id]": [
             "static/chunks/513-ba62272721a8455a.js",
-            "static/chunks/pages/[category]/detail/[id]-43fa89ce6d1dd318.js"
+            "static/chunks/pages/[category]/detail/[id]-8301d6085392cea0.js"
         ],
         "sortedPages": [
             "/",
@@ -96,5 +96,5 @@
         ]
     },
     "html_url": "https://lp1.nso.nintendo.net/?country=GB&menu_page=home",
-    "html_sha256": "d04b9ad9cefe0806ce350d4bb96911b783e135dc37a89e32b0ce973e58f17b85"
+    "html_sha256": "7d066d3a2beb5d0d27378f58d10184be10a2cbb49e2c874eaf2bb57816ddd64a"
 }

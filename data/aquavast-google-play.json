@@ -1,6 +1,6 @@
 {
-    "version": "5.0.0",
-    "updated_at": "Fri Dec 11 2026 03:12:53 GMT+0000 (Coordinated Universal Time)",
+    "version": "5.0.1",
+    "updated_at": "Wed Dec 23 2026 08:45:35 GMT+0000 (Coordinated Universal Time)",
     "result": {
         "title": "Nintendo Today!",
         "description": "Nintendo Today! is an app that brings you daily updates from Nintendo based on what you like.\n\n◆ Animated Calendar\nKeep track of the date with an animated calendar featuring your choice of characters.\n\n◆ Daily Updates\nGet updates on all things Nintendo – including Nintendo Direct news, game info, videos, comics, and more – every day.\n\n◆ Event Schedule\nKeep up with Nintendo-related events, including game releases. Link with the Google Calendar app to display your own events as well.\n\n◆ Customise Your Home Screen\nAdd a calendar widget featuring art from your favourite Nintendo game series.\n\n[Terms of Use]\nNintendo Account and persistent internet connection required. Data charges may apply.\nRequires Android 10.0 or later.\n\nNintendo Account Agreement\nhttps://accounts.nintendo.com/term_chooser/eula\n\n© Nintendo",
@@ -55,8 +55,8 @@
         "contentRatingDescription": "Parental guidance recommended",
         "adSupported": false,
         "released": "10 Mar 2025",
-        "updated": 1796958773000,
-        "version": "5.0.0",
+        "updated": 1798015535000,
+        "version": "5.0.1",
         "recentChanges": "We&#39;ve improved the app to make it more convenient to use.<br><br>The update includes:<br>・A feature that allows you to follow content you’re interested in and delivers that content to your Home screen<br>・A page where you can view content in a list arranged by series.<br><br>You can now go back and view previously released content all in one place.",
         "comments": null,
         "preregister": false,
